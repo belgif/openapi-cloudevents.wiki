@@ -55,15 +55,15 @@ Expand use of CloudEvent attributes:
 Messages modeled as an execution of an operation on a resource:
 * `subject`: identifier of the resource ; but can also be modeled as body property for more complex identifiers (e.g. composite parent/child id) or if subject is sensitive (as not to pass it in protocol headers)
   *  cloudevent `subject` is string value
-* `type`: `serviceName`.v`majorVersion`.`resourceType`[.`resourceSubtype`].`method`[.`suffix`]
-  * with `method`: get, create, update (partialUpdate?), delete or custom method (~ controller)
-  * with `suffix`: `reply` or `problemReply` (can be extended with API-specific suffix e.g. intermediateReply)
-  * TBD: for events; <method>.suffix = notify.`past participle`? (e.g notify.canceled)
-    * in order to coexist events + commands in same async API
-  * `resourceType` in plural unless a singleton resource (like in REST APIs)
+* `type`: _serviceName_`.v`_majorVersion_`.`_resourceType_[`.`_resourceSubtype_]`.`_method_[`.`_suffix_]
+  * _method_: get, create, update (partialUpdate?), delete or custom method (~ controller)
+  * _suffix_: `reply` or `problemReply` (can be extended with API-specific suffix e.g. `intermediateReply`)
+  * TBD: for events; _method_.suffix = `notify.`_past participle_? (e.g `notify.canceled`)
+    * in order to maintain events + commands in same async API
+  * _resourceType_ in plural unless a singleton resource (like in REST APIs)
 * `relatedTo` (name TBD) in case of a reply  message, with the `id` of the request message
 
-Note that `resourceType` or `method` aren't added as separated properties; bc there's probably no generic processing based on them (similar as the resource types aren't a specific field in REST APIs either).
+Note that _resourceType_ or _method_ aren't added as separated properties; bc there's probably no generic processing based on them (similar as the resource types aren't a specific field in REST APIs either).
 
 Problem messages have same representation as REST (TBD - status codes in payload - also needed in header?)
 
