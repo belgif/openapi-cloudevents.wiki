@@ -9,6 +9,9 @@ CloudEvents model only events (notifications of occurrences), but don't describe
 
 ## Logical model
 
+![Message exchanges](https://github.com/user-attachments/assets/1f764cff-ce6c-4545-8440-2adb0321b9ab)
+
+
 The model is derived from the AsyncAPI model, extended with separate types for MessageExchange, Message and MessageDefinition + CloudEvent.
 Blue = API contract
 Salmon = technical, protocol-related
@@ -46,6 +49,8 @@ Expand use of CloudEvent attributes:
 * `id` as message identifier
 * `datacontenttype`  - same meaning
 * `specversion` - same meaning or different bc of extensions?
+
+![Resource-oriented messages](https://github.com/user-attachments/assets/3945d1fc-9fb1-40c1-91b1-a2efd2629bc1)
 
 Messages modeled as an execution of an operation on a resource:
 * `subject`: identifier of the resource ; but can also be modeled as body property for more complex identifiers (e.g. composite parent/child id) or if subject is sensitive (as not to pass it in protocol headers)
