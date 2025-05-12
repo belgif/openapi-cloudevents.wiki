@@ -1,0 +1,112 @@
+Welcome to the openapi-cloudevents wiki!
+
+# Async message model
+
+## Scope
+
+Elaborate standards to exchange message asynchronously.
+CloudEvents model only events (notifications of occurrences), but don't describe other async exchanges like operations with replies e.g. consultation, modification, ...
+
+## Logical model
+
+The model is derived from the AsyncAPI model, extended with separate types for MessageExchange, Message and MessageDefinition + CloudEvent.
+Blue = API contract
+Salmon = technical, protocol-related
+Yellow = message model with subtypes
+
+_Message_
+Data belonging together that is exchanged as a whole. 
+
+Messages are immutable. During a message exchange, all data that has a functional/business meaning is considered part of the message, even if it's encoded in protocol headers. Technical protocol data, that's only meaningful for the transfer itself, isn't considered part of the message.
+
+_MessageDefinition_
+
+The definition of messages with the context of an operation, both functional as representation (schemas)
+
+A MessageDefinition is always part of a single operation, though parts of its definitions like schemas may be reused by other instances.
+
+
+## Requirements
+
+* Protocol-independent message model (though protocol binding can be specific)
+* Routing messages to correct client application(s)
+* Within an application:
+  * trigger appropriate application logic
+  * Be able to link a MessageExchange to corresponding MessageDefinition for correct interpretation and deserialization
+* Best practices resource-oriented API (REST-like), reuse of models used in REST API and CloudEvents where applicable
+* JSON-first for structured data, avoid having to split strings in parts with regexps/templates
+
+## Proposition
+
+Primarily Service and MessageDefinition used for routing and interpretation of a message.
+
+Expand use of CloudEvent attributes:
+* `source` as identifier for Service: "`serviceName`.v`majorVersion`"
+* `type` as identifier for the MessageDefinition
+* `id` as message identifier
+* `datacontenttype`  - same meaning
+* `specversion` - same meaning or different bc of extensions?
+
+Messages modeled as an execution of an operation on a resource:
+* `subject`: identifier of the resource ; but can also be modeled as body property for more complex identifiers (e.g. composite parent/child id) or if subject is sensitive (as not to pass it in protocol headers)
+  *  cloudevent `subject` is string value
+* `type`: `serviceName`.v`majorVersion`.`resourceType`[.`resourceSubtype`].`method`[.`suffix`]
+  * with `method`: get, create, update (partialUpdate?), delete or custom method (~ controller)
+  * with `suffix`: `reply` or `problemReply` (can be extended with API-specific suffix e.g. intermediateReply)
+  * TBD: for events; <method>.suffix = notify.`past participle`? (e.g notify.canceled)
+    * in order to coexist events + commands in same async API
+  * `resourceType` in plural unless a singleton resource (like in REST APIs)
+* `relatedTo` (name TBD) in case of a reply  message, with the `id` of the request message
+
+Note that `resourceType` or `method` aren't added as separated properties; bc there's probably no generic processing based on them (similar as the resource types aren't a specific field in REST APIs either).
+
+Problem messages have same representation as REST (TBD - status codes in payload - also needed in header?)
+
+
+Example: creation of meeting, with a reply
+
+```JSON
+{
+  "id": "1",
+  "source": "be.belgif.meeting.v3",
+  "type": "be.belgif.meeting.v3.meetings.create",
+  "datacontenttype": "application/json"
+  "data": {"...":"..."}
+}
+```
+
+```JSON
+{
+  "id": "2",
+  "source": "be.belgif.meeting.v3",
+  "type": "be.belgif.meeting.v3.meetings.create.reply",
+  "datacontenttype": "application/json",
+  "relatedTo": "1",
+  "subject": "132456"
+  "data": {"...":"..."}
+}
+```
+
+```JSON
+{
+  "id": "3",
+  "source": "be.belgif.meeting.v3",
+  "type": "be.belgif.meeting.v3.meetings.create.problemReply",
+  "datacontenttype": "application/problem+json",
+  "relatedTo": "1"
+  "data": {"...":"..."}
+}
+```
+
+Notification of a creation:
+
+```JSON
+{
+  "id": "4",
+  "source": "be.belgif.meeting.v3",
+  "type": "be.belgif.meeting.v3.meetings.notify.created",
+  "datacontenttype": "application/json",
+  "subject": "132456",
+  "data": {"...":"..."}
+}
+```
