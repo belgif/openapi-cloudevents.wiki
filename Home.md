@@ -18,6 +18,7 @@ Salmon = technical, protocol-related
 Yellow = message model with subtypes
 
 _Message_
+
 Data belonging together that is exchanged as a whole. 
 
 Messages are immutable. During a message exchange, all data that has a functional/business meaning is considered part of the message, even if it's encoded in protocol headers. Technical protocol data, that's only meaningful for the transfer itself, isn't considered part of the message.
