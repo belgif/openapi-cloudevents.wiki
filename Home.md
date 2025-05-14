@@ -11,10 +11,12 @@ CloudEvents model only events (notifications of occurrences), but don't describe
 
 ![Message exchanges](https://github.com/user-attachments/assets/1f764cff-ce6c-4545-8440-2adb0321b9ab)
 
-
 The model is derived from the AsyncAPI model, extended with separate types for MessageExchange, Message and MessageDefinition + CloudEvent.
+
 Blue = API contract
+
 Salmon = technical, protocol-related
+
 Yellow = message model with subtypes
 
 _Message_
