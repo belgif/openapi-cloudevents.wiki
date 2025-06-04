@@ -1,0 +1,24 @@
+## Meeting 2025-06-04
+Status update:
+* create new repo openapi-cloudevents  => done
+* [#5](https://github.com/belgif/openapi-cloudevents/issues/5) cloudevents schema: restrict additionalProperties allowed types based on spec + verify if works with code generation -> see [PR #1](https://github.com/belgif/openapi-cloudevents/pull/1)
+* add clear reference to CloudEvents spec version that the schema supports => done in PR #1
+* [#2](https://github.com/belgif/openapi-cloudevents/issues/2) CloudEvents composable schema: look into solution for code generation when combining with specific 'type' and 'data' schemas with 'allOf' (duplicate attributes with inheritance). If none found, work out variant of schemas without these properties => see [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6)
+* work out proposals around cloudevents best practices: e.g. event type naming convention, 1 schema per event type, versioning, should receivers ignore unknown event types for better event evolvability ? => discussion in [#7](https://github.com/belgif/openapi-cloudevents/issues/7) + proposition in wiki + issue + [#10](https://github.com/belgif/openapi-cloudevents/issues/10) on versioning
+* file format for cloudevents batch exchanges => created [#8](https://github.com/belgif/openapi-cloudevents/issues/8)
+* created [#11](https://github.com/belgif/openapi-cloudevents/issues/11) on how to manage event/async contracts
+
+Issues to discuss:
+* [#1](https://github.com/belgif/openapi-cloudevents/pull/1) and [PR #1](https://github.com/belgif/openapi-cloudevents/pull/1): cloudevents schema
+* [#2](https://github.com/belgif/openapi-cloudevents/issues/2) and [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) extensible cloudevents schema
+* [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
+* [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
+* [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
+* [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+
+## Meeting 2025-04-23
+Decided to: 
+* create new repo openapi-cloudevents 
+* restrict additionalProperties allowed types based on spec + verify if works with code generation
+* add clear reference to CloudEvents spec version that the schema supports
+* look into solution for code generation when combining with specific 'type' and 'data' schemas with 'allOf' (duplicate attributes with inheritance). If none found, work out variant of schemas without these properties
