@@ -2,14 +2,21 @@ Welcome to the openapi-cloudevents wiki!
 
 # Contract of CloudEvent exchanges
 
+Requirements ~ OpenAPI for REST:
+* documentation for users on event exchanges (endpoints, format, descriptions...)
+* validation of messages
+
+**OpenAPI and AsyncAPI**
 
 OpenAPI: only for REST (webhooks or pull based) 
 * in case of webhooks: either an OpenAPI of the receiver's REST API (POST operation) OR a producer's OpenAPI with [`webhooks`](https://learn.openapis.org/examples/v3.1/webhook-example.html) (only in OpenAPI 3.1) or [`callbacks`](https://learn.openapis.org/examples/v3.0/callback-example.html#yaml) with an in-API registration of a receiver endpoint URL
 
-AsyncAPI: for any protocol.
+AsyncAPI: for any protocol
 If multiple protocols are supported:
 * in case of structured CloudEvent (i.e. context attributes in JSON format): content definitions in AsyncAPI are shared, `bindings` are specific
 * if binary representation (i.e. context attributes in protocol-specific headers): definitions in Async are different per protocol because context attributes have protocol-specific prefixes
+
+**Generic vs specific contract**
 
 Depending on use case, it can be necessary to either:
 * use a generic CloudEvent schema that doesn't specify any restrictions on the actual event messages
@@ -27,6 +34,7 @@ b) when there's an endpoint for events (e.g. REST API) that's constrained to eve
 it can be useful then to avoid a split between the event metadata (CloudEvent attribute values, including event types), and the payloads
 
 **to be discussed**
+
 Can we recommend OpenAPI/AsyncAPI to allow a higher level grouping and lifecycle of all event definitions related to a single domain (service)? With event data content defined in an OpenAPI schema (for code generation and reuse of belgif)? 
 Individual JSON schemas could also be used, but these don't describe the context attributes and don't offer an overview of the domain.
 
