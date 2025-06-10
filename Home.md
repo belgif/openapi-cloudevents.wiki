@@ -79,6 +79,7 @@ A MessageDefinition is always part of a single operation, though parts of its de
 
 * Protocol-independent message model (though protocol binding can be specific)
 * Routing messages to correct client application(s)
+  * routing is expected to be done primarily based on Service and MessageDefinition
 * Within an application:
   * trigger appropriate application logic
   * Be able to link a MessageExchange to corresponding MessageDefinition for correct interpretation and deserialization
@@ -87,8 +88,6 @@ A MessageDefinition is always part of a single operation, though parts of its de
 
 ## Proposition
 
-Primarily Service and MessageDefinition used for routing and interpretation of a message.
-
 Expand use of CloudEvent attributes:
 * `source` as identifier for Service: "`serviceName`.v`majorVersion`"
 * `type` as identifier for the MessageDefinition
@@ -96,7 +95,7 @@ Expand use of CloudEvent attributes:
 * `datacontenttype`  - same meaning
 * `specversion` - same meaning or different bc of extensions?
 
-![Resource-oriented messages](https://github.com/user-attachments/assets/3945d1fc-9fb1-40c1-91b1-a2efd2629bc1)
+![Resource-oriented messages](https://github.com/user-attachments/assets/7a851f53-f858-4eeb-bb74-61a56671b6ba)
 
 Messages modeled as an execution of an operation on a resource:
 * `subject`: identifier of the resource ; but can also be modeled as body property for more complex identifiers (e.g. composite parent/child id) or if subject is sensitive (as not to pass it in protocol headers)
