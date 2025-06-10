@@ -106,7 +106,7 @@ Messages modeled as an execution of an operation on a resource:
   * TBD: for events; _method_.suffix = `notify.`_past participle_? (e.g `notify.canceled`)
     * in order to maintain events + commands in same async API
   * _resourceType_ in plural unless a singleton resource (like in REST APIs)
-* `relatedTo` (name TBD) in case of a reply  message, with the `id` of the request message
+* `relatedto` (name TBD) in case of a reply  message, with the `id` of the request message
 
 Note that _resourceType_ or _method_ aren't added as separated properties; bc there's probably no generic processing based on them (similar as the resource types aren't a specific field in REST APIs either).
 
@@ -131,7 +131,7 @@ Example: creation of meeting, with a reply
   "source": "be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create.reply",
   "datacontenttype": "application/json",
-  "relatedTo": "1",
+  "relatedto": "1",
   "subject": "132456"
   "data": {"...":"..."}
 }
@@ -143,7 +143,7 @@ Example: creation of meeting, with a reply
   "source": "be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create.problemReply",
   "datacontenttype": "application/problem+json",
-  "relatedTo": "1"
+  "relatedto": "1"
   "data": {"...":"..."}
 }
 ```
