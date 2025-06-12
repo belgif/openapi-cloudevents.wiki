@@ -33,12 +33,12 @@ a) to document the specific events exchanged over generic endpoints
 b) when there's an endpoint for events (e.g. REST API) that's constrained to events in a single domain (service)
 it can be useful then to avoid a split between the event metadata (CloudEvent attribute values, including event types), and the payloads
 
-**to be discussed**
+**WG decision**
 
-Can we recommend OpenAPI/AsyncAPI to allow a higher level grouping and lifecycle of all event definitions related to a single domain (service)? With event data content defined in an OpenAPI schema (for code generation and reuse of belgif)? 
-Individual JSON schemas could also be used, but these don't describe the context attributes and don't offer an overview of the domain.
+Recommend OpenAPI/AsyncAPI to allow a higher level grouping and lifecycle of all event definitions related to a single domain (service). With event data content defined in an OpenAPI schema (for code generation and reuse of belgif). 
+Individual JSON schemas are not recommended, as these don't describe the context attributes and don't offer an overview of the domain.
 
-When using the CloudEvents' optional `dataschema` attribute, an a URI fragment could be used to point to a schema defined within an OpenAPI, e.g. :
+Note: when using the CloudEvents' optional `dataschema` attribute, an a URI fragment could be used to point to a schema defined within an OpenAPI, e.g. :
 ```
    "dataschema": "https://example.org/eventCatalog/ssin-update-events.yaml#/components/schemas/SsinUpdateEvent"
 ```
