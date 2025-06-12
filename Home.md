@@ -89,7 +89,8 @@ A MessageDefinition is always part of a single operation, though parts of its de
 ## Proposition
 
 Expand use of CloudEvent attributes:
-* `source` as identifier for Service: "`serviceName`.v`majorVersion`"
+* `source` as identifier for Service: `urn:api:`_serviceName_`.v`_majorVersion_"
+  * prefix by `urn:api:` to make it an absolute URI as recommended by the spec
 * `type` as identifier for the MessageDefinition
 * `id` as message identifier
 * `datacontenttype`  - same meaning
@@ -118,7 +119,7 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "1",
-  "source": "be.belgif.meeting.v3",
+  "source": "urn:api:be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create",
   "datacontenttype": "application/json"
   "data": {"...":"..."}
@@ -128,7 +129,7 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "2",
-  "source": "be.belgif.meeting.v3",
+  "source": "urn:api:be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create.reply",
   "datacontenttype": "application/json",
   "relatedto": "1",
@@ -140,7 +141,7 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "3",
-  "source": "be.belgif.meeting.v3",
+  "source": "urn:api:be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create.problemReply",
   "datacontenttype": "application/problem+json",
   "relatedto": "1"
@@ -153,7 +154,7 @@ Notification of a creation:
 ```JSON
 {
   "id": "4",
-  "source": "be.belgif.meeting.v3",
+  "source": "urn:api:be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.notify.created",
   "datacontenttype": "application/json",
   "subject": "132456",
