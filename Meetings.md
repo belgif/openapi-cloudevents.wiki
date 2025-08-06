@@ -1,7 +1,9 @@
 ## Meeting 2025-08-06
 Status update:
 * [PR #1](https://github.com/belgif/openapi-cloudevents/pull/1): resolves #5 cloudevents schema - merged
+
 Issues to discuss:
+
 * [#2](https://github.com/belgif/openapi-cloudevents/issues/2) and [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) extensible cloudevents schema
 * [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
 * [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
