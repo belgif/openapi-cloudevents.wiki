@@ -1,6 +1,11 @@
 Welcome to the openapi-cloudevents wiki!
 
-# Contract of CloudEvent exchanges
+[[Work group meeting reports|Meetings]]
+
+
+# ADR: Contract of CloudEvent exchanges
+
+_status_: resolved
 
 Requirements ~ OpenAPI for REST:
 * documentation for users on event exchanges (endpoints, format, descriptions...)
@@ -43,7 +48,9 @@ Note: when using the CloudEvents' optional `dataschema` attribute, an a URI frag
    "dataschema": "https://example.org/eventCatalog/ssin-update-events.yaml#/components/schemas/SsinUpdateEvent"
 ```
 
-# Async message model
+# ADR: Async message model
+
+_status_: under discussion
 
 ## Scope
 
