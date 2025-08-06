@@ -147,12 +147,28 @@ Example: creation of meeting, with a reply
 
 ```JSON
 {
-  "id": "3",
+  "id": "987654-1234-1235-4567489798",
   "source": "urn:api:be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.create.problemReply",
   "datacontenttype": "application/problem+json",
   "relatedto": "1"
-  "data": {"...":"..."}
+  "data": {
+     "type": "urn:problem-type:belgif:badRequest",
+     "href": "https://www.belgif.be/specification/rest/api-guide/problems/badRequest.html",
+     "title": "Bad Request",
+     "status": 400,
+     "detail":  "The input message is incorrect",
+     "instance": "urn:uuid:987654-1234-1235-4567489798",
+     "issues": [
+       {
+        "type": "urn:problem-type:belgif:input-validation:schemaViolation",
+        "detail": "examplePropertyWithPattern a2345678901 doesn't match pattern '^\\d{11}$'",
+        "in": "body",
+        "name": "items[0].examplePropertyWithPattern",
+        "value": "a2345678901"
+      }
+    ]
+  }
 }
 ```
 
