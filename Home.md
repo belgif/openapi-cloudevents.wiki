@@ -126,7 +126,8 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "1",
-  "source": "urn:api:be.belgif.meeting.v3",
+  "service": "be.belgif.meeting.v3",
+  "source": "urn:cbe:enterprisenumber:1234567890",
   "type": "be.belgif.meeting.v3.meetings.create",
   "datacontenttype": "application/json"
   "data": {"...":"..."}
@@ -136,10 +137,12 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "2",
-  "source": "urn:api:be.belgif.meeting.v3",
+  "service": "be.belgif.meeting.v3",
+  "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
   "type": "be.belgif.meeting.v3.meetings.create.reply",
   "datacontenttype": "application/json",
   "relatedto": "1",
+  "relatedtosource": "urn:cbe:enterprisenumber:1234567890",
   "subject": "132456"
   "data": {"...":"..."}
 }
@@ -148,10 +151,12 @@ Example: creation of meeting, with a reply
 ```JSON
 {
   "id": "987654-1234-1235-4567489798",
-  "source": "urn:api:be.belgif.meeting.v3",
+  "service": "be.belgif.meeting.v3",
+  "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
   "type": "be.belgif.meeting.v3.meetings.create.problemReply",
   "datacontenttype": "application/problem+json",
-  "relatedto": "1"
+  "relatedto": "1",
+  "relatedtosource": "urn:cbe:enterprisenumber:1234567890",
   "data": {
      "type": "urn:problem-type:belgif:badRequest",
      "href": "https://www.belgif.be/specification/rest/api-guide/problems/badRequest.html",
