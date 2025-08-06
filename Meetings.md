@@ -6,7 +6,7 @@ Status update:
 Issues to discuss:
 
 * [#2](https://github.com/belgif/openapi-cloudevents/issues/2) and [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) extensible cloudevents schema
-* [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
+* [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts and [rest-guide PR #238](https://github.com/belgif/rest-guide/pull/238)
 * [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
 * [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
 * [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
