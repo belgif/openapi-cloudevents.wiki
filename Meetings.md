@@ -1,6 +1,7 @@
 ## Meeting 2025-08-06
 Status update:
 * [PR #1](https://github.com/belgif/openapi-cloudevents/pull/1): resolves #5 cloudevents schema - merged
+* REST design WG: discussion started on modeling of inheritance/composition + feedback on initial schemas (continued in #2)
 
 Issues to discuss:
 
