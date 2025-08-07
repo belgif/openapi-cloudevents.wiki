@@ -96,16 +96,16 @@ A MessageDefinition is always part of a single operation, though parts of its de
 ## Proposition
 
 Expand use of CloudEvent attributes:
-* `source` as identifier for Service: `urn:api:`_serviceName_`.v`_majorVersion_"
-  * prefix by `urn:api:` to make it an absolute URI as recommended by the spec
 * `type` as identifier for the MessageDefinition
 * `id` as message identifier
+* `source` - same meaning. An API may enforce restrictions on its value. e.g. for a message sent by a client cross-check its value with authenticated user
 * `datacontenttype`  - same meaning
 * `specversion` - same meaning or different bc of extensions?
 
 ![Resource-oriented messages](https://github.com/user-attachments/assets/7a851f53-f858-4eeb-bb74-61a56671b6ba)
 
 Messages modeled as an execution of an operation on a resource:
+* `service` as identifier for Service: ``_serviceName_`.v`_majorVersion_"
 * `subject`: identifier of the resource ; but can also be modeled as body property for more complex identifiers (e.g. composite parent/child id) or if subject is sensitive (as not to pass it in protocol headers)
   *  cloudevent `subject` is string value
 * `type`: _serviceName_`.v`_majorVersion_`.`_resourceType_[`.`_resourceSubtype_]`.`_method_[`.`_suffix_]
