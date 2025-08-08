@@ -183,7 +183,7 @@ Notification of a creation:
 {
   "id": "4",
   "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
-  "service: "be.belgif.meeting.v3",
+  "service": "be.belgif.meeting.v3",
   "type": "be.belgif.meeting.v3.meetings.notify.created",
   "datacontenttype": "application/json",
   "subject": "132456",
