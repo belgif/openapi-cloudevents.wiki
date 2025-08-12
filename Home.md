@@ -126,6 +126,7 @@ The default value of `datacontenttype` is `application/json` for CloudEvents JSO
 
 ```JSON
 {
+  "specversion": "1.0",
   "id": "1",
   "service": "be.belgif.meeting.v3",
   "source": "urn:cbe:enterprisenumber:1234567890",
@@ -137,6 +138,7 @@ The default value of `datacontenttype` is `application/json` for CloudEvents JSO
 
 ```JSON
 {
+  "specversion": "1.0",
   "id": "2",
   "service": "be.belgif.meeting.v3",
   "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
@@ -151,6 +153,7 @@ The default value of `datacontenttype` is `application/json` for CloudEvents JSO
 
 ```JSON
 {
+  "specversion": "1.0",
   "id": "987654-1234-1235-4567489798",
   "service": "be.belgif.meeting.v3",
   "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
@@ -182,6 +185,7 @@ Notification of a creation:
 
 ```JSON
 {
+  "specversion": "1.0",
   "id": "4",
   "source": "urn:cbe:enterprisenumber:<nsso enterprisenumber>",
   "service": "be.belgif.meeting.v3",
