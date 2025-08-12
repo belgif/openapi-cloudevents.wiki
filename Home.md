@@ -143,7 +143,7 @@ Example: creation of meeting, with a reply
   "datacontenttype": "application/json",
   "relatedto": "1",
   "relatedtosource": "urn:cbe:enterprisenumber:1234567890",
-  "subject": "132456"
+  "subject": "132456",
   "data": {"...":"..."}
 }
 ```
