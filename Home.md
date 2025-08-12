@@ -122,6 +122,7 @@ Problem messages have same representation as REST (TBD - status codes in payload
 
 
 Example: creation of meeting, with a reply
+The default value of `datacontenttype` is `application/json` for CloudEvents JSON Format representation, so can be omitted in some of these examples.
 
 ```JSON
 {
@@ -129,7 +130,7 @@ Example: creation of meeting, with a reply
   "service": "be.belgif.meeting.v3",
   "source": "urn:cbe:enterprisenumber:1234567890",
   "type": "be.belgif.meeting.v3.meetings.create",
-  "datacontenttype": "application/json"
+  "datacontenttype": "application/json",
   "data": {"...":"..."}
 }
 ```
