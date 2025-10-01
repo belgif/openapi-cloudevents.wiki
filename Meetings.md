@@ -8,6 +8,7 @@ Issues to discuss:
 * PR # (TODO) for [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
 * [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
 * [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
 
 ## Meeting 2025-08-06
 Status update:
