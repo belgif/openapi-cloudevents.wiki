@@ -1,3 +1,14 @@
+## Meeting 2025-10-01
+Status update:
+* REST design WG: modeling of inheritance/composition added to REST guide
+* [#2](https://github.com/belgif/openapi-cloudevents/issues/2) and [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) extensible cloudevents schema => merged and closed
+
+Issues to discuss:
+* review of [rest-guide PR #238](https://github.com/belgif/rest-guide/pull/238) for [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
+* PR # (TODO) for [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
+* [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
+* [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+
 ## Meeting 2025-08-06
 Status update:
 * [PR #1](https://github.com/belgif/openapi-cloudevents/pull/1): resolves #5 cloudevents schema - merged
