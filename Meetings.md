@@ -5,7 +5,7 @@ Status update:
 
 Issues to discuss:
 * review of [rest-guide PR #238](https://github.com/belgif/rest-guide/pull/238) for [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
-** also includes changes for [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
+  * also includes changes for [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
 * [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
 * [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
 * [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
