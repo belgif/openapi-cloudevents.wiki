@@ -1,14 +1,31 @@
+## Meeting 2025-01-14
+Status update:
+* REST guide update 2025-11-24 with new guidelines on CloudEvents and OpenAPI/AsyncAPI 
+* schemas changed for 'AsynchronousMessage' and inheritance structure
+* 3 issues closed (#7 message model, #10 versioning, #11 contract)
+* new issues:
+  * [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
+  * [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+  * [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
+
+Issues to discuss:
+* Review of (upcoming) PR for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+* [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
+* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
+* [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
+* [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+
 ## Meeting 2025-10-01
 Status update:
 * REST design WG: modeling of inheritance/composition added to REST guide
 * [#2](https://github.com/belgif/openapi-cloudevents/issues/2) and [PR #6](https://github.com/belgif/openapi-cloudevents/pull/6) extensible cloudevents schema => merged and closed
 
-Issues to discuss:
-* review of [rest-guide PR #238](https://github.com/belgif/rest-guide/pull/238) for [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
+Issues discussed:
+* reviewed [rest-guide PR #238](https://github.com/belgif/rest-guide/pull/238) for [#11](https://github.com/belgif/openapi-cloudevents/issues/11) Event/Async contracts
   * also includes changes for [#10](https://github.com/belgif/openapi-cloudevents/issues/10) Versioning
 * [#7](https://github.com/belgif/openapi-cloudevents/issues/7) Message model
 * [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
-* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
+* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing -> to continue next meeting
 
 ## Meeting 2025-08-06
 Status update:
