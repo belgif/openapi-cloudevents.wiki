@@ -50,7 +50,7 @@ Note: when using the CloudEvents' optional `dataschema` attribute, an a URI frag
 
 # ADR: Async message model
 
-_status_: under discussion
+_status_: resolved
 
 ## Scope
 
