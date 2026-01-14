@@ -1,3 +1,15 @@
+## Meeting 2025-03-11
+Status update:
+* status of issues: x closed, y new issues (to be completed)
+* new issues (to be completed)
+
+Issues to discuss:
+* Final review of PRs for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+* [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
+* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
+* [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
+* [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+
 ## Meeting 2025-01-14
 Status update:
 * REST guide update 2025-11-24 with new guidelines on CloudEvents and OpenAPI/AsyncAPI 
@@ -8,12 +20,9 @@ Status update:
   * [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
   * [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
 
-Issues to discuss:
-* Review of (upcoming) PR for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
+Issues discussed:
+* Review of PRs for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
 * [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
-* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
-* [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
-* [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
 
 ## Meeting 2025-10-01
 Status update:
