@@ -6,7 +6,7 @@ Welcome to the openapi-cloudevents wiki!
 
 _status_: WIP
 
-_context_: Should a `service` extension attribute be defined and mandatory for each Asynchronous Message?
+_context_:  **How should the "service" concept be represented in an Asynchronous Message?**
 
 A `service` defines a group of related asynchronous message types, that are, compliant to the Belgif guidelines, defined and versioned together.
 
