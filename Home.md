@@ -2,6 +2,48 @@ Welcome to the openapi-cloudevents wiki!
 
 [[Work group meeting reports|Meetings]]
 
+# ADR: `service` context attribute
+
+_status_: WIP
+
+_context_: Should a `service` extension attribute be defined and mandatory for each Asynchronous Message?
+
+A `service` defines a group of related asynchronous message types, that are, compliant to the Belgif guidelines, defined and versioned together.
+
+Note: The content of an Asynchronous Message (as defined by CloudEvent spec) should be independent of technical exchange protocol i.e. the message should stay the same when exchanged over multiple protocols, or multiple intermediairies. So if `service` is part of the message, it shouldn't have a significance regarding to the technical exchange of the message. An OpenAPI or AsyncAPI description does include these technical exchange protocols, so their may be multiple OpenAPIs/AsyncAPIs for the same `service` but they should reference the same message definitions.
+
+_use cases_ for the service value:
+
+The concept `service` can be used:
+- as first level of routing, especially for channels over which messages are exchanged of multiple services
+- functional grouping for incident management, troubleshooting, metrics, logs (event types are too fine grained)
+- identifier of the message description and the lifecycle (versioning) of their definition
+- functional grouping for authorization mgmt or subscriptions
+
+_How to represent the `service`_
+
+Two options:
+
+1. as a context attribute `service` (a custom attribute alongside the CloudEvent standard attributes)
+    * it would also be the prefix of the event `type` string, but not as authoritative source. CloudEvent spec defines 'type' as primary routing criteria and recommends reverse DNS, which is why service is included as prefix.
+2. only as prefix of the event `type` attribute
+    * 2a) without a special separator, using `.` as for other parts
+    * 2b) with a `:` as special separator, allowing easier extraction of the service name
+
+_Evaluation_
+
+* (2+) There's redundancy of `service` within type.  Duplicates the information and may lead to inconsistencies.
+* (1+) An explicit field can be extracted by middleware that doesn't offer customization logic (e.g. broker message logs), and is easier to find for operators that don't know about the guidelines on the `type` prefix
+* (2a+) a `.` separator is conform to common practice (though not restricted by spec)
+* (2a-) a `.` separator makes it hard to extract the service from the `type` when not knowing the possible `service` values beforehand
+  * this _might_ be be the case for metrics and logs
+  * I arrived at regexp `^(.*?v\d+)\.` with this type: `org.example.vat.v12.something.v13.somethingelse`
+  
+Other remarks:
+* Size increase of adding `service` should still be acceptable: best to measure in percent of total size and compression in storage could reduce this a lot
+* A prefix mapping is most of the time supported for routing, e.g. [the draft subscriptions spec](https://github.com/cloudevents/spec/blob/main/subscriptions/spec.md#324-filters)
+* maintaining `service` as optional could become messy because there's no guarantee then if it's present
+* we add additional semantics to the `type` value that's not part of the CloudEvent spec. But it does seem compatible with the CloudEvent spec "SHOULD be prefixed with a reverse-DNS name".
 
 # ADR: Contract of CloudEvent exchanges
 
