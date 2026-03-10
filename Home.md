@@ -4,7 +4,7 @@ Welcome to the openapi-cloudevents wiki!
 
 # ADR: `service` context attribute
 
-_status_: WIP
+_status_: WIP  [issue #24](https://github.com/belgif/openapi-cloudevents/issues/24)
 
 _context_:  **How should the "service" concept be represented in an Asynchronous Message?**
 
