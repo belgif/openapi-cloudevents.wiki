@@ -34,8 +34,8 @@ Two options:
 
 _Evaluation_
 
-* (2+) There's redundancy of `service` within type.  Duplicates the information and may lead to inconsistencies.
-* (1+) An explicit field can be extracted by middleware that doesn't offer customization logic (e.g. broker message logs), and is easier to find for operators that don't know about the guidelines on the `type` prefix
+* (2+) There's redundancy of `service` within `type`.  Duplicate information may lead to inconsistencies.
+* (1+) An explicit field can still be extracted by tooling/middleware that doesn't provide processing (e.g. broker message logs), and is also easier to find for operators that don't know about the guidelines on the `type` prefix
 * (2a+) a `.` separator is conform to common practice (though not restricted by spec)
 * (2a-) a `.` separator makes it hard to extract the service from the `type` when not knowing the possible `service` values beforehand
   * this _might_ be be the case for metrics and logs
