@@ -26,6 +26,8 @@ Two options:
 
 1. as a context attribute `service` (a custom attribute alongside the CloudEvent standard attributes)
     * it would also be the prefix of the event `type` string, but not as authoritative source. CloudEvent spec defines 'type' as primary routing criteria and recommends reverse DNS, which is why service is included as prefix.
+    * 1a) as mandatory attribute
+    * 1b) as optional attribute
 2. only as prefix of the event `type` attribute
     * 2a) without a special separator, using `.` as for other parts
     * 2b) with a `:` as special separator, allowing easier extraction of the service name
@@ -38,11 +40,12 @@ _Evaluation_
 * (2a-) a `.` separator makes it hard to extract the service from the `type` when not knowing the possible `service` values beforehand
   * this _might_ be be the case for metrics and logs
   * I arrived at regexp `^(.*?v\d+)\.` with this type: `org.example.vat.v12.something.v13.somethingelse`
-  
+* (1b-) maintaining `service` as optional could become messy because there's no guarantee then if it's present so logic can't depend on it
+* (1a-) expecting `service` to be mandatory could make processing incompatible with third party CloudEvents that don't follow Belgif guidelines
+
 Other remarks:
 * Size increase of adding `service` should still be acceptable: best to measure in percent of total size and compression in storage could reduce this a lot
 * A prefix mapping is most of the time supported for routing, e.g. [the draft subscriptions spec](https://github.com/cloudevents/spec/blob/main/subscriptions/spec.md#324-filters)
-* maintaining `service` as optional could become messy because there's no guarantee then if it's present
 * we add additional semantics to the `type` value that's not part of the CloudEvent spec. But it does seem compatible with the CloudEvent spec "SHOULD be prefixed with a reverse-DNS name".
 
 # ADR: Contract of CloudEvent exchanges
