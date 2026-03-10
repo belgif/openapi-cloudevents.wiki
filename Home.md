@@ -41,7 +41,7 @@ _Evaluation_
   * this _might_ be be the case for metrics and logs
   * I arrived at regexp `^(.*?v\d+)\.` with this type: `org.example.vat.v12.something.v13.somethingelse`
 * (1b-) maintaining `service` as optional could become messy because there's no guarantee then if it's present so logic can't depend on it
-* (1a-) expecting `service` to be mandatory could make processing incompatible with third party CloudEvents that don't follow Belgif guidelines
+* (1a-) ... but when processing third party CloudEvents that don't follow Belgif guidelines, logic still required to handle messages without `service` 
 
 Other remarks:
 * Size increase of adding `service` should still be acceptable: best to measure in percent of total size and compression in storage could reduce this a lot
