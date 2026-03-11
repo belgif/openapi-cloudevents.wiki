@@ -42,9 +42,9 @@ _Evaluation_
   * I arrived at regexp `^(.*?v\d+)\.` with this type: `org.example.vat.v12.something.v13.somethingelse`
 * (1b-) maintaining `service` as optional could become messy because there's no guarantee then if it's present so logic can't depend on it
 * (1a-) ... but when processing third party CloudEvents that don't follow Belgif guidelines, logic still required to handle messages without `service` 
+* (1a-) Size increase of adding `service`: most cases limited impact (percent of total size and compression in storage) but at very high scale can be a cost increase (e.g. uncompressed DB storage)
 
 Other remarks:
-* Size increase of adding `service` should still be acceptable: best to measure in percent of total size and compression in storage could reduce this a lot
 * A prefix mapping is most of the time supported for routing, e.g. [the draft subscriptions spec](https://github.com/cloudevents/spec/blob/main/subscriptions/spec.md#324-filters)
 * we add additional semantics to the `type` value that's not part of the CloudEvent spec. But it does seem compatible with the CloudEvent spec "SHOULD be prefixed with a reverse-DNS name".
 
