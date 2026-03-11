@@ -1,4 +1,17 @@
-## Meeting 2025-03-11
+## Meeting 2026-05-20
+
+Status update:
+* status of issues: x closed, y new issues (to be completed)
+* new issues (to be completed)
+* openapi-cloudevents release (upcoming)
+* REST guide update (upcoming)
+
+Issues to discuss:
+* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
+* [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
+* [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+
+## Meeting 2026-03-11
 Status update:
 * status of issues: x closed, y new issues (to be completed)
 * new issues (to be completed)
@@ -11,7 +24,7 @@ Issues to discuss:
 * [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
 
-## Meeting 2025-01-14
+## Meeting 2026-01-14
 Status update:
 * REST guide update 2025-11-24 with new guidelines on CloudEvents and OpenAPI/AsyncAPI 
 * schemas changed for 'AsynchronousMessage' and inheritance structure
