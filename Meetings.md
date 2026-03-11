@@ -6,6 +6,7 @@ Status update:
 Issues to discuss:
 * Final review of PRs for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
 * [#24 `service` context attribute](https://github.com/belgif/openapi-cloudevents/issues/24)
+* [PR #273](https://github.com/belgif/rest-guide/pull/273) Clarify identity of a message
 * [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
 * [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
