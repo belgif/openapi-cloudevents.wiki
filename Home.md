@@ -40,7 +40,7 @@ _Evaluation_
 * (2a-) a `.` separator makes it hard to extract the service from the `type` when not knowing the possible `service` values beforehand
   * this _might_ be be the case for metrics and logs
   * I arrived at regexp `^(.*?v\d+)\.` with this type: `org.example.vat.v12.something.v13.somethingelse`
-* (1b-) maintaining `service` as optional could become messy because there's no guarantee then if it's present so logic can't depend on it
+* (1b-) maintaining `service` as optional could become messy for endpoints or applications that accept events from multiple services (e.g. service integrator) because there's no guarantee then if it's present so logic can't depend on it
 * (1a-) ... but when processing third party CloudEvents that don't follow Belgif guidelines, logic still required to handle messages without `service` 
 * (1a-) Size increase of adding `service`: most cases limited impact (percent of total size and compression in storage) but at very high scale can be a cost increase (e.g. uncompressed DB storage)
 
