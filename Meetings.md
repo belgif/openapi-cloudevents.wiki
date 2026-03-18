@@ -3,13 +3,13 @@
 Status update:
 * status of issues: x closed, y new issues (to be completed)
 * new issues (to be completed)
-* openapi-cloudevents release (upcoming)
+* openapi-cloudevents v1.0.0 is released
 * REST guide update (upcoming)
 
 Issues to discuss:
-* [#18](https://github.com/belgif/openapi-cloudevents/issues/18) Idempotent out-of-order processing
 * [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+* other issues (e.g. REST protocol of webhook or pull?)
 
 ## Meeting 2026-03-11
 Status update:
