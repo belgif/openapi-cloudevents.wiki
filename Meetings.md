@@ -2,19 +2,30 @@
 
 Status update:
 * status of issues: x closed, y new issues (to be completed)
+  * closed: #24 (service attribute), #18 (out-of-order processsing)
+* pull requests:
+  * [#31 update examples](https://github.com/belgif/openapi-cloudevents/pull/31)
 * new issues (to be completed)
+  * [#32 naming convention for `type`](https://github.com/belgif/openapi-cloudevents/issues/32)
+  * [#34 usage of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
+  * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+  * [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
+  * [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
+  * [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
 * openapi-cloudevents v1.0.0 is released
 * REST guide update (upcoming)
 
 Issues to discuss:
-* [#19 Long-running tasks vs events/asynchronous messages](https://github.com/belgif/openapi-cloudevents/issues/19)
-* [#20 codegen issue with multiple inheritance](https://github.com/belgif/openapi-cloudevents/issues/20)
+* [#32 naming convention for `type`](https://github.com/belgif/openapi-cloudevents/issues/32)
+* [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
+* [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
+* [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
+* [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
 * other issues (e.g. REST protocol of webhook or pull?)
 
 ## Meeting 2026-03-11
 Status update:
-* status of issues: x closed, y new issues (to be completed)
-* new issues (to be completed)
+* status of issues: no closed or new issues 
 
 Issues to discuss:
 * Final review of PRs for [#8](https://github.com/belgif/openapi-cloudevents/issues/8) Batch file format
