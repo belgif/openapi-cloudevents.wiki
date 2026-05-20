@@ -1,8 +1,12 @@
 ## Meeting 2026-05-20
 
 Status update:
-* status of issues: x closed, y new issues (to be completed)
-  * closed: #24 (service attribute), #18 (out-of-order processsing)
+* status updates:
+  * issues: x closed, y new issues (to be completed)
+    * closed: #24 (service attribute), #18 (out-of-order processing)
+  * openapi-cloudevents v1.0.0 (and v1.0.1) is released
+  * REST guide was update (v2026-04) with many changes in the async chapter
+  * taskforce EDA
 * pull requests:
   * [#31 update examples](https://github.com/belgif/openapi-cloudevents/pull/31)
 * new issues (to be completed)
@@ -12,8 +16,6 @@ Status update:
   * [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
   * [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
   * [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
-* openapi-cloudevents v1.0.0 is released
-* REST guide update (upcoming)
 
 Issues to discuss:
 * [#32 naming convention for `type`](https://github.com/belgif/openapi-cloudevents/issues/32)
