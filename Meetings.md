@@ -2,7 +2,7 @@
 
 Status update:
 * status updates:
-  * issues: x closed, y new issues (to be completed)
+  * issues: 2 closed, 7 new issues (to be completed)
     * closed: #24 (service attribute), #18 (out-of-order processing)
   * openapi-cloudevents v1.0.0 (and v1.0.1) is released
   * REST guide was update (v2026-04) with many changes in the async chapter
