@@ -16,8 +16,10 @@ Status update:
   * [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
   * [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
   * [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
+  * [#42 validation of `specversion`](https://github.com/belgif/openapi-cloudevents/issues/42)
 
 Issues to discuss:
+* [#42 validation of `specversion`](https://github.com/belgif/openapi-cloudevents/issues/42)
 * [#32 naming convention for `type`](https://github.com/belgif/openapi-cloudevents/issues/32)
 * [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
 * [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
