@@ -13,6 +13,8 @@ Status update:
 
 Issues to discuss:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+* [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
+* [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
 * (to be completed)
 * other issues (e.g. REST protocol of webhook or pull?)
 
