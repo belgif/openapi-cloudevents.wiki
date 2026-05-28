@@ -1,11 +1,31 @@
+## Meeting 2026-09-16
+
+Status update:
+* status updates:
+  * issues: x closed, y new issues (to be completed)
+  * openapi-cloudevents v1.1.0 is released
+* pull requests:
+  * [#284 `type` naming convention](https://github.com/belgif/rest-guide/pull/284) - also plural vs singular to discuss
+  * [#285 Specify specversion attribute and handling unknown attributes](https://github.com/belgif/rest-guide/pull/285)
+  * [#286 Size of an async message](https://github.com/belgif/rest-guide/pull/286)
+  * [#287 Problem replies](https://github.com/belgif/rest-guide/pull/287)
+* new issues (to be completed)
+
+Issues to discuss:
+* [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+* (to be completed)
+* other issues (e.g. REST protocol of webhook or pull?)
+
+Next WG meeting: xx/11/2026?
+
 ## Meeting 2026-05-20
 
 Status update:
 * status updates:
-  * issues: 2 closed, 7 new issues (to be completed)
+  * issues: 2 closed, 7 new issues
     * closed: #24 (service attribute), #18 (out-of-order processing)
   * openapi-cloudevents v1.0.0 (and v1.0.1) is released
-  * REST guide was update (v2026-04) with many changes in the async chapter
+  * REST guide was updated (v2026-04) with many changes in the async chapter
   * taskforce EDA
 * pull requests:
   * [#31 update examples](https://github.com/belgif/openapi-cloudevents/pull/31)
@@ -18,14 +38,14 @@ Status update:
   * [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
   * [#42 validation of `specversion`](https://github.com/belgif/openapi-cloudevents/issues/42)
 
-Issues to discuss:
+Issues discussed:
 * [#42 validation of `specversion`](https://github.com/belgif/openapi-cloudevents/issues/42)
 * [#32 naming convention for `type`](https://github.com/belgif/openapi-cloudevents/issues/32)
 * [#36 max size of async msg](https://github.com/belgif/openapi-cloudevents/issues/36)
 * [#37 problem response for request/reply](https://github.com/belgif/openapi-cloudevents/issues/37)
 * [#38 problem response when `service` or `type` not found](https://github.com/belgif/openapi-cloudevents/issues/38)
-* [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
-* other issues (e.g. REST protocol of webhook or pull?)
+
+Next WG: 2026-09-16
 
 ## Meeting 2026-03-11
 Status update:
