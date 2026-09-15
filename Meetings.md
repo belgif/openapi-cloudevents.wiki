@@ -7,6 +7,7 @@ Status update:
 * pull requests:
   * [#284 `type` naming convention](https://github.com/belgif/rest-guide/pull/284) - also plural vs singular to discuss
   * [#285 Specify specversion attribute and handling unknown attributes](https://github.com/belgif/rest-guide/pull/285)
+    *  + [#302 Generalize API versioning](https://github.com/belgif/rest-guide/pull/302)
   * [#286 Size of an async message](https://github.com/belgif/rest-guide/pull/286)
   * [#287 Problem replies](https://github.com/belgif/rest-guide/pull/287)
 * new issues (to be completed)
