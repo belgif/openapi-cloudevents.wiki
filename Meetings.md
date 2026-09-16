@@ -2,7 +2,7 @@
 
 Status update:
 * status updates:
-  * issues: x closed, y new issues (to be completed)
+  * issues: 2 closed, 0 new issues (to be completed)
   * openapi-cloudevents v1.1.0 is released
 * pull requests:
   * [#284 `type` naming convention](https://github.com/belgif/rest-guide/pull/284) - also plural vs singular to discuss
@@ -10,16 +10,14 @@ Status update:
     *  + [#302 Generalize API versioning](https://github.com/belgif/rest-guide/pull/302)
   * [#286 Size of an async message](https://github.com/belgif/rest-guide/pull/286)
   * [#287 Problem replies](https://github.com/belgif/rest-guide/pull/287)
-* new issues (to be completed)
 
 Issues to discuss:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
 * [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
 * [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
-* (to be completed)
 * other issues (e.g. REST protocol of webhook or pull?)
 
-Next WG meeting: xx/11/2026?
+Next WG meeting: 18/11/2026?
 
 ## Meeting 2026-05-20
 
