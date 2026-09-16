@@ -1,10 +1,27 @@
+## Meeting 2026-11-18
+
+Status update:
+* status updates:
+  * issues: x closed, y new issue (to be completed)
+  * rest guide update (upcoming)
+* review of pull requests:
+  * (upcoming PR) for [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
+New issues:
+* (to be completed)
+Issues to discuss:
+* [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+* [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
+* [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
+
+Next WG meeting: xx/01/2026?
+
 ## Meeting 2026-09-16
 
 Status update:
 * status updates:
   * issues: 2 closed, 1 new issue
   * openapi-cloudevents v1.1.0 is released
-* pull requests:
+* pull requests reviewed:
   * [#284 `type` naming convention](https://github.com/belgif/rest-guide/pull/284) - also plural vs singular to discuss
   * [#285 Specify specversion attribute and handling unknown attributes](https://github.com/belgif/rest-guide/pull/285)
     *  + [#302 Generalize API versioning](https://github.com/belgif/rest-guide/pull/302)
@@ -14,14 +31,12 @@ Status update:
 New issue:
 * [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53)
 
-Issues to discuss:
+Issues discussed:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
 * [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
-* [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
+* [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53)
 
-
-
-Next WG meeting: 18/11/2026?
+Next WG meeting: 18/11/2026
 
 ## Meeting 2026-05-20
 
