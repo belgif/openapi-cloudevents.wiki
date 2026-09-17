@@ -6,6 +6,7 @@ Status update:
   * rest guide update (upcoming)
 * review of pull requests:
   * [PR rest-guide #303](https://github.com/belgif/rest-guide/pull/303) for [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
+
 New issues:
 * (to be completed)
 Issues to discuss:
