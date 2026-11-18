@@ -17,6 +17,7 @@ New issues:
 
 Issues to discuss:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+* [#38 `type` for unroutable messages](https://github.com/belgif/openapi-cloudevents/issues/38)
 * [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
 
