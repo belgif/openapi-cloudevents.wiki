@@ -2,19 +2,25 @@
 
 Status update:
 * status updates:
-  * issues: x closed, y new issue (to be completed)
-  * rest guide update (upcoming)
+  * issues: 4 closed, no new issues
+  * rest guide update was updated on 2026-09-28:
+    * distinguish between event, command and query archetypes
+    * update rule [[async-svctype]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-svctype): new naming convention of type
+    * update rule [[async-ctxt]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-ctxt): specversion attribute and handling unknown context attributes
+    * new rule [[async-prbl]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-prbl): problem replies
+    * new rule [[async-size]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-size): size of Asynchronous Messages and the claim check pattern
 * review of pull requests:
   * [PR rest-guide #303](https://github.com/belgif/rest-guide/pull/303) for [#34 Clarify the use of `dataschema`](https://github.com/belgif/openapi-cloudevents/issues/34)
 
 New issues:
-* (to be completed)
+* no new issues
+
 Issues to discuss:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
 * [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
 
-Next WG meeting: xx/01/2026?
+Next WG meeting: ?
 
 ## Meeting 2026-09-16
 
