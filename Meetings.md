@@ -1,9 +1,31 @@
+## Meeting 2027-02-10
+
+Status update:
+* status updates:
+  * issues: 1 closed, X new issues (to be updated)
+  * rest guide update (upcoming):
+    * changes to clarify the use of `dataschema`
+* review of pull requests:
+  * (upcoming) PR for [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
+  * (upcoming) PR for [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
+
+New issues:
+* (to be completed)
+
+Issues to discuss:
+* [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
+  * describe pros/cons of pull vs push style
+  * standardize pull-style
+  * standardize webhook
+
+Next WG meeting: ?
+
 ## Meeting 2026-11-18
 
 Status update:
 * status updates:
   * issues: 4 closed, no new issues
-  * rest guide update was updated on 2026-09-28:
+  * rest guide was updated on 2026-09-28:
     * distinguish between event, command and query archetypes
     * update rule [[async-svctype]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-svctype): new naming convention of type
     * update rule [[async-ctxt]](https://www.belgif.be/specification/rest/api-guide/events.html#rule-async-ctxt): specversion attribute and handling unknown context attributes
@@ -15,13 +37,13 @@ Status update:
 New issues:
 * no new issues
 
-Issues to discuss:
+Issues discussed:
 * [#35 length restrictions on context attributes](https://github.com/belgif/openapi-cloudevents/issues/35)
 * [#38 `type` for unroutable messages](https://github.com/belgif/openapi-cloudevents/issues/38)
 * [#19 Asynchronous message commands vs long running tasks](https://github.com/belgif/openapi-cloudevents/issues/19)
 * [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
 
-Next WG meeting: ?
+Next WG meeting: 2027-10-02
 
 ## Meeting 2026-09-16
 
