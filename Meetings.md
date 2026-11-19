@@ -13,7 +13,7 @@ New issues:
 * (to be completed)
 
 Issues to discuss:
-* [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53) - status update
+* [#53 REST protocol to exchange Async Messages](https://github.com/belgif/openapi-cloudevents/issues/53)
   * describe pros/cons of pull vs push style
   * standardize pull-style
   * standardize webhook
